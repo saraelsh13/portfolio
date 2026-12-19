@@ -20,7 +20,7 @@ What I cover in the full case study:
 - Reusable patterns for risk disclosures, explainability, and model monitoring
 - Collaboration with legal, security, and engineering
 
-[Read the case study](ai-governance-docs.md)
+[Read the case study](/portfolio/ai-governance-docs.html)
 
 ---
 
@@ -35,7 +35,7 @@ In the full breakdown:
 - Guardrail strategies, escalation paths, and failure messaging
 - Data and feedback loops to refine responses
 
-[Read the case study](llm-ux-patterns.md)
+[Explore the AI prompt library](/portfolio/ai-prompt-library.html)
 
 ---
 
@@ -44,7 +44,7 @@ In the full breakdown:
 **Focus**: Clarity, risk messaging, empty states, transactional emails  
 **Signals for**: Mercury
 
-[Read the case study](fintech-onboarding.md)
+[Related work on banking and insurance copy](/content-design/manulife-content.html)
 
 ---
 
@@ -53,16 +53,16 @@ In the full breakdown:
 **Focus**: Docs as a service, components, contribution models  
 **Signals for**: GitBook, Anthropic
 
-[Read the case study](docs-system.md)
+[Explore documentation standards and workflows](/content-design/technical-writing/practice.html)
 
 
 ---
 
 ### 5. Internal Content Partnerships  
 Cross-functional content governance and collaboration model for product teams.  
-[Read the case study →](internal-content-partnerships.md)
+[Read the case study →](/portfolio/internal-content-partnerships.html)
 
 ---
 
-[Home](index.md) · [Work](work.md) · [Systems & AI](systems-ai.md) · [Accessibility](accessibility.md) · [Credits](credits.md) · [Now](now.md)
+[Archive home](/portfolio/) · [Work](/portfolio/work.html) · [Systems & AI](/portfolio/systems-ai.html) · [Accessibility](/portfolio/accessibility.html) · [Credits](/portfolio/credits.html) · [Now](/portfolio/now.html)
 

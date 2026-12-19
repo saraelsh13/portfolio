@@ -40,4 +40,4 @@ These examples illustrate how I design language for LLM workflows inside enterpr
 
 ---
 
-[Home](index.md) · [Work](work.md) · [Systems & AI](systems-ai.md) · [Accessibility](accessibility.md) · [Credits](credits.md) · [Now](now.md)
+[Archive home](/portfolio/) · [Work](/portfolio/work.html) · [Systems & AI](/portfolio/systems-ai.html) · [Accessibility](/portfolio/accessibility.html) · [Credits](/portfolio/credits.html) · [Now](/portfolio/now.html)
