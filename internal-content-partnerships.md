@@ -11,7 +11,7 @@ Large enterprise software ecosystems depend on clear, consistent internal conten
 The challenge was to build a **content partnership model** connecting product, engineering, and UX teams through shared content systems and governance practices.
 
 
-<img src="architecture-diagram.svg" width="900" height="700">
+<img src="/portfolio/architecture-diagram.svg" alt="Content partnership workflow" width="900" height="700" style="max-width:100%;height:auto">
 <p align="center">Diagram showing internal stakeholders feeding into the content design system and completing the feedback cycle.</p>
 
 ---
