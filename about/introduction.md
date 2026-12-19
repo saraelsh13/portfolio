@@ -30,5 +30,5 @@ This portfolio serves as a working example of how I structure information for AI
 
 ---
 
-[Home](index.md) · [Work](work.md) · [Systems & AI](systems-ai.md) · [Accessibility](accessibility.md) · [Credits](credits.md) · [Now](now.md)
+[Home](/portfolio/) · [Work](/portfolio/work/) · [Systems & AI](/portfolio/systems-ai/) · [Accessibility](/portfolio/accessibility/) · [Credits](/portfolio/credits/) · [Now](/portfolio/now/)
 

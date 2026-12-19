@@ -7,7 +7,6 @@ title: "Systems and AI"
 
 This page is here for teams who care how content scales, not just how it sounds.
 
-![AI content workflow diagram](assets/ai-content-workflow.png)
 
         ┌────────────────────────────┐
         │        INPUTS              │
@@ -66,10 +65,10 @@ This page is here for teams who care how content scales, not just how it sounds.
 
 You can explore specific frameworks and examples in my case studies under **Work**.
 
-Explore my [AI Prompt Library](/portfolio/ai-prompt-library.html) for examples of structured prompting and evaluation.
+Explore my [AI Prompt Library](/portfolio/ai-prompt-library/) for examples of structured prompting and evaluation.
 
 
 ---
 
-[Archive home](/portfolio/) · [Work](/portfolio/work.html) · [Systems & AI](/portfolio/systems-ai.html) · [Accessibility](/portfolio/accessibility.html) · [Credits](/portfolio/credits.html) · [Now](/portfolio/now.html)
+[Archive home](/portfolio/) · [Work](/portfolio/work/) · [Systems & AI](/portfolio/systems-ai/) · [Accessibility](/portfolio/accessibility/) · [Credits](/portfolio/credits/) · [Now](/portfolio/now/)
 

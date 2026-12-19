@@ -20,7 +20,7 @@ What I cover in the full case study:
 - Reusable patterns for risk disclosures, explainability, and model monitoring
 - Collaboration with legal, security, and engineering
 
-[Read the case study](/portfolio/ai-governance-docs.html)
+[Read the case study](/portfolio/ai-governance-docs/)
 
 ---
 
@@ -35,7 +35,7 @@ In the full breakdown:
 - Guardrail strategies, escalation paths, and failure messaging
 - Data and feedback loops to refine responses
 
-[Explore the AI prompt library](/portfolio/ai-prompt-library.html)
+[Explore the AI prompt library](/portfolio/ai-prompt-library/)
 
 ---
 
@@ -60,9 +60,9 @@ In the full breakdown:
 
 ### 5. Internal Content Partnerships  
 Cross-functional content governance and collaboration model for product teams.  
-[Read the case study →](/portfolio/internal-content-partnerships.html)
+[Read the case study →](/portfolio/internal-content-partnerships/)
 
 ---
 
-[Archive home](/portfolio/) · [Work](/portfolio/work.html) · [Systems & AI](/portfolio/systems-ai.html) · [Accessibility](/portfolio/accessibility.html) · [Credits](/portfolio/credits.html) · [Now](/portfolio/now.html)
+[Archive home](/portfolio/) · [Work](/portfolio/work/) · [Systems & AI](/portfolio/systems-ai/) · [Accessibility](/portfolio/accessibility/) · [Credits](/portfolio/credits/) · [Now](/portfolio/now/)
 

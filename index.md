@@ -33,7 +33,7 @@ I design retrieval-ready content, quality criteria, source traceability, escalat
 
 I worked on complex AI and data-product documentation, including information architecture, shared terminology, reusable patterns, and content governance.
 
-[Read the case study](/portfolio/ai-governance-docs.html)
+[Read the case study](/portfolio/ai-governance-docs/)
 
 ### Financial-services content systems
 
@@ -51,5 +51,5 @@ I treat content as an end-to-end system. I connect user needs, product behaviour
 
 ---
 
-[Work](/portfolio/work.html) · [Systems & AI](/portfolio/systems-ai.html) · [Writing](/portfolio/writing.html)
+[Work](/portfolio/work/) · [Systems & AI](/portfolio/systems-ai/) · [Writing](/portfolio/writing/)
 

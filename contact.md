@@ -17,4 +17,4 @@ I am especially interested in teams working on AI platforms, developer tools, sa
 
 ---
 
-[Archive home](/portfolio/) · [Work](/portfolio/work.html) · [Systems & AI](/portfolio/systems-ai.html) · [Accessibility](/portfolio/accessibility.html) · [Credits](/portfolio/credits.html) · [Now](/portfolio/now.html)
+[Archive home](/portfolio/) · [Work](/portfolio/work/) · [Systems & AI](/portfolio/systems-ai/) · [Accessibility](/portfolio/accessibility/) · [Credits](/portfolio/credits/) · [Now](/portfolio/now/)
